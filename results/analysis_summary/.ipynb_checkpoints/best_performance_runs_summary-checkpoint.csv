@@ -1,0 +1,8 @@
+task_id,best_fold_idx,best_accuracy,best_f1_score,best_precision,best_recall,best_specificity,best_auc_roc,best_loss,cm_plot_path,curves_plot_path
+bonn_bonn_multi_bonn,3,0.882,0.8808418087663579,0.8817430859977484,0.882,,0.9741249999999999,0.3661164741516113,results\confusion_matrices\bonn_bonn_multi_bonn_fold3_cm.png,results\training_curves\bonn_bonn_multi_bonn_fold3_curves.png
+bonn_bonn_s_f,0,0.985,0.9849996249906248,0.9850485048504851,0.985,0.99,0.98785,0.6239237403869629,results\confusion_matrices\bonn_bonn_s_f_fold0_cm.png,results\training_curves\bonn_bonn_s_f_fold0_curves.png
+bonn_bonn_s_n,1,1.0,1.0,1.0,1.0,1.0,1.0,0.03266169100999832,results\confusion_matrices\bonn_bonn_s_n_fold1_cm.png,results\training_curves\bonn_bonn_s_n_fold1_curves.png
+bonn_bonn_s_o,3,1.0,1.0,1.0,1.0,1.0,1.0,0.6240559959411621,results\confusion_matrices\bonn_bonn_s_o_fold3_cm.png,results\training_curves\bonn_bonn_s_o_fold3_curves.png
+bonn_bonn_s_vs_others,1,0.996,0.99375,0.99375,0.99375,0.9975,0.9989624999999999,0.01591717651486397,results\confusion_matrices\bonn_bonn_s_vs_others_fold1_cm.png,results\training_curves\bonn_bonn_s_vs_others_fold1_curves.png
+bonn_bonn_s_z,0,1.0,1.0,1.0,1.0,1.0,1.0,0.3506820297241211,results\confusion_matrices\bonn_bonn_s_z_fold0_cm.png,results\training_curves\bonn_bonn_s_z_fold0_curves.png
+hauz_hauz_ictal_vs_interictal,0,0.5,0.3333333333333333,0.25,0.5,0.0,0.5,0.6934127807617188,results\confusion_matrices\hauz_hauz_ictal_vs_interictal_fold0_cm.png,results\training_curves\hauz_hauz_ictal_vs_interictal_fold0_curves.png
